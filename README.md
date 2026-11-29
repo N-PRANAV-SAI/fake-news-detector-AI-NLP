@@ -5,14 +5,14 @@
 **A Multi-Modal, Evidence-Augmented News Verification Engine combining Calibrated Machine Learning, Automated Claim Extraction, Live External Evidence Retrieval, and Analyst Triage Workflows.**
 
 [![Python](https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue?logo=python&logoColor=white)](https://python.org)
-[![FastAPI](https://img.shields.io/badge/FastAPI-Production%20REST%20API-009688?logo=fastapi&logoColor=white)](http://localhost:8000/docs)
-[![Streamlit](https://img.shields.io/badge/Streamlit-Executive%20Dashboard-FF4B4B?logo=streamlit&logoColor=white)](http://localhost:8501)
+[![FastAPI](https://img.shields.io/badge/FastAPI-Production%20REST%20API-009688?logo=fastapi&logoColor=white)](#-quick-start-local-setup)
+[![Streamlit](https://img.shields.io/badge/Streamlit-Executive%20Dashboard-FF4B4B?logo=streamlit&logoColor=white)](#-quick-start-local-setup)
 [![scikit-learn](https://img.shields.io/badge/scikit--learn-Calibrated%20Classifier-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
 [![Tests](https://img.shields.io/badge/Tests-42%20Passed%20(100%25)-brightgreen?logo=pytest&logoColor=white)](https://docs.pytest.org)
 [![Docker](https://img.shields.io/badge/Docker-Containerized-2496ED?logo=docker&logoColor=white)](https://www.docker.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-[Live Dashboard](http://localhost:8501) • [API Swagger Docs](http://localhost:8000/docs) • [Architecture](#-system-architecture) • [Deployment](#-deployment-guide)
+[Architecture](#-system-architecture) • [Quick Start](#-quick-start-local-setup) • [Deployment](#-production-deployment-guide) • [API Reference](#-api-reference)
 
 </div>
 
@@ -92,6 +92,8 @@ flowchart TD
 ## 📊 Empirical Performance & Validation
 
 Evaluated with honest holdout protocols (stratified 80/20 train/test split, wire-source artifacts stripped, and 3-fold cross-validation):
+
+> **Dataset Context & Real-World Disclaimer**: These benchmark metrics (99.3% accuracy, 1.000 ROC-AUC) are computed on the included curated dataset of 2,038 balanced news items (curated across Reuters wire articles and multi-domain benchmark hoaxes); because the sample size is relatively small and domain-curated, this benchmark score reflects in-distribution stylistic separability rather than an empirical claim of real-world generalization across open-web misinformation streams. See `outputs/leakage_report.json` for detailed source-confounding analysis.
 
 | Metric | Holdout Test Performance | Notes |
 | :--- | :--- | :--- |
