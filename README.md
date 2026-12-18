@@ -14,6 +14,14 @@
 
 [Architecture](#-system-architecture) • [Quick Start](#-quick-start-local-setup) • [Deployment](#-production-deployment-guide) • [API Reference](#-api-reference)
 
+**Live Dashboard:** [Streamlit Cloud](https://fake-news-detector-ai-nlp-jx9pxbx5uyptxtmvkatna2.streamlit.app/) • **Demo Video:** [YouTube](https://youtu.be/Ng1MnwLPGd0?si=7Vk8n5NChaqyTGMC) • **GitHub:** [N-PRANAV-SAI/fake-news-detector-AI-NLP](https://github.com/N-PRANAV-SAI/fake-news-detector-AI-NLP)
+
+## Screenshots
+
+| TrustSignal Operations Dashboard | Risk Score & Explainable Verdict | Model Diagnostics & Confounding Audit |
+|---|---|---|
+| ![TrustSignal Dashboard](assets/screenshots/home.png) | ![TrustSignal Risk Score](assets/screenshots/demo-workflow.png) | ![TrustSignal Diagnostics](assets/screenshots/results.png) |
+
 </div>
 
 ---
@@ -122,7 +130,7 @@ Evaluated with honest holdout protocols (stratified 80/20 train/test split, wire
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/Fake-News-Detector.git
+git clone https://github.com/N-PRANAV-SAI/fake-news-detector-AI-NLP.git
 cd Fake-News-Detector
 ```
 
